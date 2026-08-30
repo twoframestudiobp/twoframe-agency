@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e0e12"/>
+      <stop offset="50%" stop-color="#14111d"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="80%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#purpleGlow)"/>
+
+  <!-- Grid overlay -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+    <line x1="0" y1="200" x2="1600" y2="200"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+  </g>
+
+  <!-- Editorial typography layout -->
+  <text x="120" y="140" fill="#a855f7" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="6" font-weight="600">TWOFRAME AGENCY</text>
+  <text x="120" y="440" fill="#fafafa" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700" letter-spacing="-1">Arcok. Karakterek. Lehetőségek.</text>
+  <text x="120" y="510" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" letter-spacing="0.5">Modell- és talent képviselet a TwoFrame Studio kreatív hátterével.</text>
+
+  <rect x="120" y="550" width="80" height="3" fill="#a855f7"/>
+
+  <text x="120" y="800" fill="#71717a" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="2">TWOFRAME AGENCY — POWERED BY TWOFRAME STUDIO</text>
+  <text x="1480" y="800" text-anchor="end" fill="#71717a" font-family="monospace" font-size="14">BUDAPEST / EDITORIAL</text>
+</svg>

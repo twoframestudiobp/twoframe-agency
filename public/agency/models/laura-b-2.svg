@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b2e"/>
+      <stop offset="50%" stop-color="#121215"/>
+      <stop offset="100%" stop-color="#13111c"/>
+    </linearGradient>
+    <radialGradient id="glow-2" cx="70%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="noise-2">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.05 0"/>
+      <feComposite in2="SourceGraphic" in="gl" operator="in"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="1000" fill="url(#grad-2)"/>
+  <rect width="800" height="1000" fill="url(#glow-2)"/>
+  
+  <!-- Architectural Editorial Lines -->
+  <line x1="60" y1="60" x2="740" y2="60" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="60" y1="940" x2="740" y2="940" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="60" y1="60" x2="60" y2="940" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="740" y1="60" x2="740" y2="940" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  
+  <!-- Center Fashion Portrait Geometry -->
+  <g transform="translate(400, 460)">
+    <circle cx="0" cy="-60" r="140" fill="none" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="-60" r="110" fill="#18181b" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+    
+    <!-- Abstract Editorial Silhouette -->
+    <path d="M-50,60 C-40,-40 -20,-110 0,-110 C20,-110 40,-40 50,60 C70,140 100,180 120,220 L-120,220 C-100,180 -70,140 -50,60 Z" 
+          fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1"/>
+    
+    <!-- Minimalist Face / Hair Lines -->
+    <path d="M-30,-60 Q0,-10 30,-60" fill="none" stroke="#f4f4f5" stroke-opacity="0.4" stroke-width="2"/>
+    <circle cx="-15" cy="-70" r="3" fill="#ffffff" fill-opacity="0.7"/>
+    <circle cx="15" cy="-70" r="3" fill="#ffffff" fill-opacity="0.7"/>
+    <path d="M-8,-40 L8,-40" stroke="#a855f7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Watermark & Editorial Meta -->
+  <text x="90" y="100" fill="#ffffff" fill-opacity="0.4" font-family="system-ui, -apple-system, sans-serif" font-size="12" letter-spacing="4" font-weight="600">TWOFRAME AGENCY</text>
+  <text x="710" y="100" text-anchor="end" fill="#a855f7" fill-opacity="0.8" font-family="system-ui, -apple-system, sans-serif" font-size="11" letter-spacing="3" font-weight="500">HIGH FASHION</text>
+  
+  <text x="90" y="860" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Laura B.</text>
+  <text x="90" y="895" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="1.5">Studio Comp Card · Look 02</text>
+
+  <rect x="90" y="915" width="40" height="2" fill="#a855f7"/>
+  <text x="710" y="895" text-anchor="end" fill="#71717a" font-family="monospace" font-size="12">PORTFOLIO / #2</text>
+</svg>

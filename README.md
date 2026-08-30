@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TwoFrame Agency — by TwoFrame Studio
 
-## Getting Started
+A **TwoFrame Agency** a TwoFrame Studio modell-, talent- és kreatív képviseleti divíziója. A weboldal a modellképviseletet ötvözi a professzionális vizuális tartalomgyártás és kampányprodukció hátterével.
 
-First, run the development server:
+> **Márkapozicionálás:** *„Arcok. Karakterek. Lehetőségek. — Modell- és talent képviselet a TwoFrame Studio kreatív hátterével.”*  
+> **Kreatív háttér:** [TwoFrame Studio (twoframe.hu)](https://twoframe.hu)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🛠️ Technológiai Stack
+
+- **Framework:** Next.js (App Router)
+- **Nyelv:** TypeScript
+- **Stílus:** Tailwind CSS + Vanilla CSS tokens
+- **Ikonok:** Lucide Icons
+- **Képek:** Next.js Image optimalizálás
+- **Lokalizáció:** Magyar (hu-HU), Europe/Budapest időzóna
+- **Architektúra:** Clean component architecture, Standalone GitHub & Vercel kompatibilis
+
+---
+
+## 📂 Weboldal Struktúra & Oldalak
+
+| Útvonal | Oldal / Funkció | Leírás |
+|---|---|---|
+| `/` | **Főoldal** | Hero szekció, kiemelt modellek, „Nem csak közvetítünk” koncepció, ügyfél előnézet, casting CTA |
+| `/modellek` | **Modell Könyvtár** | Interaktív szűrők (Nő, Férfi, Talent & Karakter, Fashion, Commercial), magasság szerinti szűrés, keresés |
+| `/modellek/[slug]` | **Modell Profil** | Dinamikus portfólió, comp-card galéria, méretek (magasság, mell, derék, csípő, cipő, haj, szem), közvetlen érdeklődési modal |
+| `/jelentkezes` | **Modell Jelentkezés** | Fotózási útmutató („Nem kell profi fotó”), 4 db fotófeltöltési slot, űrlap validáció, 18 év alatti tájékoztató |
+| `/ugyfeleknek` | **Ügyfeleknek & Casting** | Szolgáltatások (commercial, fashion, event, casting), „Kreatív produkció egy helyen” TwoFrame Studio szinergia, casting brief űrlap |
+| `/rolunk` | **Rólunk** | Márkatörténet, filozófia, értékek, Powered by TwoFrame Studio blokk, menedzsment struktúra |
+| `/kapcsolat` | **Kapcsolat** | 2-irányú megkeresés választó (Ügyfél casting brief vs. Talent megkeresés), közvetlen elérhetőségek |
+| `/adatkezeles` | **Adatkezelési Tájékoztató** | GDPR & adatvédelmi jogi előkészítés |
+| `/aszf` | **ÁSZF** | Általános szerződési feltételek struktúra |
+
+---
+
+## 📸 Képstruktúra
+
+A képek és vizuális elemek a `/public/agency/` mappában találhatók:
+
+```
+public/
+└── agency/
+    ├── brand/          # Logó és márkajelzések
+    ├── editorial/      # Kampány és casting bannerek
+    └── models/         # Modell comp-card és portfólió képek
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Modellképek egyszerűen cserélhetők a `src/data/models.ts` fájlban megadott elérési utakon keresztül.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Helyi Fejlesztés & Futtatás
 
-## Learn More
+### 1. Függőségek telepítése
+```bash
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Fejlesztői szerver indítása
+```bash
+npm run dev
+```
+Nyisd meg a böngészőben: [http://localhost:3000](http://localhost:3000)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 3. Production build készítése
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 4. Production szerver indítása
+```bash
+npm start
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ☁️ Telepítés (Vercel & GitHub)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A repository teljesen szabványos és azonnal telepíthető Vercelre:
+
+1. Töltsd fel a repository-t GitHubra.
+2. Kapcsold össze a Vercel fiókoddal (`Import Git Repository`).
+3. Framework Preset: **Next.js**.
+4. Nincs szükség adatbázisra vagy környezeti változókra a publikus oldal indításához.
+5. Kattints a **Deploy** gombra.
+
+---
+
+© TwoFrame Agency — by TwoFrame Studio. Minden jog fenntartva.
