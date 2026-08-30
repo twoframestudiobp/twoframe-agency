@@ -17,6 +17,7 @@ import {
 import Button from '@/components/ui/Button';
 import Badge from '@/components/ui/Badge';
 import ModelInquiryModal from '@/components/models/ModelInquiryModal';
+import { getAssetPath } from '@/lib/utils';
 
 interface ModelProfileViewProps {
   model: Model;
@@ -96,7 +97,7 @@ export default function ModelProfileView({
             {/* Primary Main Visual */}
             <div className="relative aspect-[4/5] rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl">
               <Image
-                src={model.images[selectedImageIndex] || model.coverImage}
+                src={getAssetPath(model.images[selectedImageIndex] || model.coverImage)}
                 alt={`${model.name} — TwoFrame Agency portfólió`}
                 fill
                 priority
@@ -130,7 +131,7 @@ export default function ModelProfileView({
                     }`}
                   >
                     <Image
-                      src={img}
+                      src={getAssetPath(img)}
                       alt={`${model.name} fotó ${idx + 1}`}
                       fill
                       sizes="20vw"

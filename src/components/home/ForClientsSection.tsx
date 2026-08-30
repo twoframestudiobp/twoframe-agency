@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import { ArrowRight, CheckCircle2, MessageSquare, Sparkles } from 'lucide-react';
 import Button from '@/components/ui/Button';
+import { getAssetPath } from '@/lib/utils';
 
 export default function ForClientsSection() {
   const targetAudience = [
@@ -59,7 +60,7 @@ export default function ForClientsSection() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/10] sm:aspect-[4/3] rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl group">
               <Image
-                src="/agency/editorial/campaign-casting.svg"
+                src={getAssetPath('/agency/editorial/campaign-casting.svg')}
                 alt="TwoFrame Agency Casting & Client Services"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

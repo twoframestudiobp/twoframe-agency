@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Sparkles, Compass, ShieldCheck } from 'lucide-react';
 import Button from '@/components/ui/Button';
+import { getAssetPath } from '@/lib/utils';
 
 export default function HeroSection() {
   return (
@@ -74,7 +75,7 @@ export default function HeroSection() {
               {/* Main Editorial Card */}
               <div className="relative aspect-[4/5] rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl shadow-purple-950/20 group">
                 <Image
-                  src="/agency/editorial/hero-editorial.svg"
+                  src={getAssetPath('/agency/editorial/hero-editorial.svg')}
                   alt="TwoFrame Agency Editorial Look"
                   fill
                   priority

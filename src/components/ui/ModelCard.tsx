@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Model } from '@/data/models';
 import { ArrowRight, MapPin } from 'lucide-react';
 import Badge from '@/components/ui/Badge';
+import { getAssetPath } from '@/lib/utils';
 
 interface ModelCardProps {
   model: Model;
@@ -19,7 +20,7 @@ export default function ModelCard({ model, priority = false }: ModelCardProps) {
       {/* Image Container with 4:5 Portrait Aspect Ratio */}
       <div className="relative aspect-[4/5] w-full overflow-hidden bg-zinc-900">
         <Image
-          src={model.coverImage}
+          src={getAssetPath(model.coverImage)}
           alt={`${model.name} — TwoFrame Agency modell`}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

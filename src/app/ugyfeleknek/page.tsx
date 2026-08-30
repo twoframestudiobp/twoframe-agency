@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import ClientInquiryForm from '@/components/forms/ClientInquiryForm';
 import Button from '@/components/ui/Button';
+import { getAssetPath } from '@/lib/utils';
 
 export const metadata: Metadata = {
   title: 'Ügyfeleknek & Casting | TwoFrame Agency — by TwoFrame Studio',
@@ -181,7 +182,7 @@ export default function ClientsPage() {
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-video sm:aspect-square rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl">
                 <Image
-                  src="/agency/editorial/studio-production.svg"
+                  src={getAssetPath('/agency/editorial/studio-production.svg')}
                   alt="TwoFrame Studio Produkció"
                   fill
                   className="object-cover"
